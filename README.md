@@ -14,6 +14,8 @@ That command parses the wiki markdown, writes an allowlisted `_site/` directory,
 
 Open `_site/index.html` through any static file server. Hash routes such as `#/monk/benedict-of-nursia` work on GitHub Pages without extra rewrite rules.
 
+GitHub Pages for this repository should publish from the `gh-pages` branch, which the Pages workflow updates after a successful build on `main`. Pull requests run the same build without deploying.
+
 ## What the reader includes
 
 - Chronological timeline with century, era, and tradition or order filters
